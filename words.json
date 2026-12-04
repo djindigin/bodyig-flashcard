@@ -2471,6 +2471,286 @@
       "pronunciation": "",
       "source": "禁忌1",
       "example": ""
+    },
+    {
+      "id": "680, 682",
+      "tibetan": "ནམ་རྒྱུན། དུས་རྒྱུན།",
+      "wylie": "nam rgyun dus rgyun",
+      "meaning": "日常，平常",
+      "pos": "副词/名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "684",
+      "tibetan": "ཐབ་ཆས།",
+      "wylie": "thab chas",
+      "meaning": "厨具",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "687",
+      "tibetan": "གཙང་མ།",
+      "wylie": "gtsang ma",
+      "meaning": "干净的",
+      "pos": "形容词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "690",
+      "tibetan": "བཙོག་པ།",
+      "wylie": "btsog pa",
+      "meaning": "脏的；粪便",
+      "pos": "形容词/名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "694, 695, 696, 697",
+      "tibetan": "འབྱིད། ཕྱིས། དབྱི། ཕྱིས།",
+      "wylie": "byid phyis dbyi phyis",
+      "meaning": "擦",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "699",
+      "tibetan": "རྒན་འཁོགས།",
+      "wylie": "rgan 'khogs",
+      "meaning": "老人",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "702",
+      "tibetan": "ཁ་རྒྱུན།",
+      "wylie": "kha rgyun",
+      "meaning": "口头禅",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "705",
+      "tibetan": "སྣེ་ལེན་ཞུ།",
+      "wylie": "sne len zhu",
+      "meaning": "招待",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "708",
+      "tibetan": "གོམས་གཤིས།",
+      "wylie": "goms gshis",
+      "meaning": "习惯",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "711",
+      "tibetan": "གཙང་སྦྲ་བྱེད།",
+      "wylie": "gtsang sbra byed",
+      "meaning": "打扫",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "713",
+      "tibetan": "རེ་རེ།",
+      "wylie": "re re",
+      "meaning": "每个",
+      "pos": "代词/形容词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "716",
+      "tibetan": "སོ་རྒྱག",
+      "wylie": "so rgyag",
+      "meaning": "咬",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "719",
+      "tibetan": "ཁ་ཕྱེ།",
+      "wylie": "kha phye",
+      "meaning": "打开",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "722",
+      "tibetan": "རེས་མོས་བྱེད།",
+      "wylie": "res mos byed",
+      "meaning": "轮流",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "725, 726, 727, 728",
+      "tibetan": "བླུག བླུགས བླུག བླུགས།",
+      "wylie": "blug blugs blug blugs",
+      "meaning": "倒；放",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "730",
+      "tibetan": "ཞབས་དག་རྒྱག",
+      "wylie": "zhabs dag rgyag",
+      "meaning": "干杯",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "732",
+      "tibetan": "ཆུ་རྒྱག",
+      "wylie": "chu rgyag",
+      "meaning": "浇水",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "734, 735, 736, 737",
+      "tibetan": "སྦྲེ བསྒྲེས། བསྒྲེ སྒྲེས།",
+      "wylie": "sbre bsgres bsgre sgres",
+      "meaning": "蘸",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "739, 740, 741, 742",
+      "tibetan": "སྒྱུར། བསྒྱུར། བསྒྱུར། སྒྱུར།",
+      "wylie": "sgyur bsgyur bsgyur sgyur",
+      "meaning": "翻译",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "744",
+      "tibetan": "འབུལ་གཏོར་བྱེད།",
+      "wylie": "bul gtor byed",
+      "meaning": "敬洒",
+      "pos": "动词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "747",
+      "tibetan": "ཕལ་ཆེར།",
+      "wylie": "phal cher",
+      "meaning": "大概",
+      "pos": "副词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "749",
+      "tibetan": "སྲིན་མཛུབ།",
+      "wylie": "srin mdzub",
+      "meaning": "无名指",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "751",
+      "tibetan": "མཛུབ་མོ།",
+      "wylie": "mdzub mo",
+      "meaning": "手指",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "754",
+      "tibetan": "མེས་པོ།",
+      "wylie": "mes po",
+      "meaning": "祖先",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "757",
+      "tibetan": "སེན་མོ།",
+      "wylie": "sen mo",
+      "meaning": "指甲",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "760",
+      "tibetan": "སྤྱི་སྐད།",
+      "wylie": "spyi skad",
+      "meaning": "通用语",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "763",
+      "tibetan": "ཕ་སྐད།",
+      "wylie": "pha skad",
+      "meaning": "母语",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
+    },
+    {
+      "id": "765",
+      "tibetan": "གོས་ཐུང་།",
+      "wylie": "gos thung",
+      "meaning": "裤子",
+      "pos": "名词",
+      "pronunciation": "",
+      "source": "禁忌2",
+      "example": ""
     }
   ]
 }
