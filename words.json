@@ -2192,7 +2192,7 @@
       "source": "学习语言2",
       "example": ""
     },
-        {
+    {
       "id": "570, 571, 572, 573",
       "tibetan": "འཛེམ། འཛེམས། འཛེམ། འཛེམས།",
       "wylie": "dzem 'dzems 'dzem 'dzems",
@@ -2751,6 +2751,286 @@
       "pronunciation": "",
       "source": "禁忌2",
       "example": ""
+    },
+    {
+      "tibetan": "ད་རེས།",
+      "meaning": "本次",
+      "pos": "",
+      "wylie": "da res",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_001",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཐོབ་ཀྱག་གོ་ཀྱག",
+      "meaning": "突然",
+      "pos": "",
+      "wylie": "thob kyag go kyag",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_002",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཧོབ་དེ་ཁ།",
+      "meaning": "突然",
+      "pos": "",
+      "wylie": "hob de kha",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_003",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "གོམས་འགྲོ",
+      "meaning": "适应，习惯",
+      "pos": "v.",
+      "wylie": "goms 'gro",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_004",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "འགུལ་སྐྱོད་རྒྱག",
+      "meaning": "动，动弹",
+      "pos": "v.",
+      "wylie": "'gul skyod rgyag",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_005",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "དྲག་ཏུ་འགྲོ",
+      "meaning": "愈合",
+      "pos": "v.",
+      "wylie": "drag tu 'gro",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_006",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "སྣང་དག",
+      "meaning": "忧虑",
+      "pos": "",
+      "wylie": "snang dag",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_007",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ན་ཟུག་འཇགས།",
+      "meaning": "止疼",
+      "pos": "v.",
+      "wylie": "na zug 'jags",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_008",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "འཇགས།",
+      "meaning": "稳定，稳住",
+      "pos": "v.",
+      "wylie": "'jags",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_009",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཨེམ་ཆི།",
+      "meaning": "医生",
+      "pos": "",
+      "wylie": "em chi",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_010",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཚ་བ་རྒྱས།",
+      "meaning": "发烧",
+      "pos": "v.",
+      "wylie": "tsha ba rgyas",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_011",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཚ་བ་འཇགས།",
+      "meaning": "退烧",
+      "pos": "v.",
+      "wylie": "tsha ba 'jags",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_012",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཕན་ཐོགས།",
+      "meaning": "起效",
+      "pos": "v.",
+      "wylie": "phan thogs",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_013",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ལྗིད་པོ།",
+      "meaning": "重的",
+      "pos": "",
+      "wylie": "ljid po",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_014",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཤེལ་དམ།",
+      "meaning": "玻璃瓶",
+      "pos": "",
+      "wylie": "shel dam",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_015",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ལན་རྒྱག",
+      "meaning": "回复",
+      "pos": "v.",
+      "wylie": "lan rgyag",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_016",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "འཚོལ། བཙལ། བཙལ། ཚོལ།",
+      "meaning": "寻找",
+      "pos": "v.",
+      "wylie": "'tshol, btsal, btsal, tshol",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_017",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "འཕྲོད།",
+      "meaning": "（药物）适应",
+      "pos": "v.",
+      "wylie": "'phrod",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_018",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཉམས་གསོ་བྱེད།",
+      "meaning": "维修，修缮",
+      "pos": "v.",
+      "wylie": "nyams gso byed",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_019",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "གསར་བརྗེ་བྱེད།",
+      "meaning": "革命",
+      "pos": "v.",
+      "wylie": "gsar brje byed",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_020",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "རྗེ། བརྗེས། བརྗེ། རྗེས།",
+      "meaning": "换",
+      "pos": "v.",
+      "wylie": "rje, brjes, brje, rjes",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_021",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "རིལ་བུ།",
+      "meaning": "丸子",
+      "pos": "",
+      "wylie": "ril bu",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_022",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཞོན། ཞོན། བཞོན། ཞོན།",
+      "meaning": "骑",
+      "pos": "v.",
+      "wylie": "zhon, zhon, bzhon, zhon",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_023",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཀྲུང་དབྱང་།",
+      "meaning": "中央",
+      "pos": "",
+      "wylie": "krung dbyang",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_024",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "ཉེན་ཁ་ཚ་པོ།",
+      "meaning": "危险的",
+      "pos": "",
+      "wylie": "nyen kha tsha po",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_025",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "བདེ་འཇགས་ཚ་པོ།",
+      "meaning": "安全的",
+      "pos": "",
+      "wylie": "bde 'jags tsha po",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_026",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "འཛེག འཛེགས། འཛེག འཛེགས།",
+      "meaning": "攀登",
+      "pos": "v.",
+      "wylie": "'dzeg, 'dzegs, 'dzeg, 'dzegs",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_027",
+      "source": "就医1"
+    },
+    {
+      "tibetan": "བརྗེ་པོ་རྒྱག",
+      "meaning": "交换",
+      "pos": "v.",
+      "wylie": "brje po rgyag",
+      "pronunciation": "",
+      "example": "",
+      "id": "就医1_028",
+      "source": "就医1"
     }
   ]
 }
