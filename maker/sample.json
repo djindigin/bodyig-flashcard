@@ -1,0 +1,286 @@
+{
+  "rows": [
+    {
+      "tibetan": "ད་རེས།",
+      "meaning": "本次",
+      "pos": "",
+      "start": 0.48,
+      "end": 1.26,
+      "forms": 1,
+      "wylie": "da res",
+      "note": ""
+    },
+    {
+      "tibetan": "ཐོབ་ཀྱག་ཐོ་ཀྱག",
+      "meaning": "突然",
+      "pos": "",
+      "start": 3.77,
+      "end": 4.9,
+      "forms": 1,
+      "wylie": "thob kyag tho kyag",
+      "note": "核对藏文与发音"
+    },
+    {
+      "tibetan": "ཧོབ་དེ་ཁ།",
+      "meaning": "突然",
+      "pos": "",
+      "start": 7.98,
+      "end": 8.87,
+      "forms": 1,
+      "wylie": "hob de kha",
+      "note": "核对藏文与发音"
+    },
+    {
+      "tibetan": "གོམས་འགྲོ",
+      "meaning": "适应，习惯",
+      "pos": "v.",
+      "start": 12.45,
+      "end": 13.47,
+      "forms": 1,
+      "wylie": "goms 'gro",
+      "note": ""
+    },
+    {
+      "tibetan": "འགུལ་སྐྱོད་རྒྱག",
+      "meaning": "动，动弹",
+      "pos": "v.",
+      "start": 17.65,
+      "end": 18.73,
+      "forms": 1,
+      "wylie": "'gul skyod rgyag",
+      "note": ""
+    },
+    {
+      "tibetan": "དྲག་ཏུ་འགྲོ",
+      "meaning": "愈合",
+      "pos": "v.",
+      "start": 22.46,
+      "end": 23.51,
+      "forms": 1,
+      "wylie": "drag tu 'gro",
+      "note": ""
+    },
+    {
+      "tibetan": "སྣང་དག",
+      "meaning": "忧虑",
+      "pos": "",
+      "start": 26.72,
+      "end": 27.59,
+      "forms": 1,
+      "wylie": "snang dag",
+      "note": "核对藏文与发音"
+    },
+    {
+      "tibetan": "ན་ཟུག་འཇགས།",
+      "meaning": "止疼",
+      "pos": "v.",
+      "start": 30.62,
+      "end": 31.76,
+      "forms": 1,
+      "wylie": "na zug 'jags",
+      "note": ""
+    },
+    {
+      "tibetan": "འཇགས།",
+      "meaning": "稳定，稳住",
+      "pos": "v.",
+      "start": 34.36,
+      "end": 35.1,
+      "forms": 1,
+      "wylie": "'jags",
+      "note": ""
+    },
+    {
+      "tibetan": "ཨེམ་ཆི།",
+      "meaning": "医生",
+      "pos": "",
+      "start": 38.39,
+      "end": 39.2,
+      "forms": 1,
+      "wylie": "em chi",
+      "note": ""
+    },
+    {
+      "tibetan": "ཚ་བ་རྒྱས།",
+      "meaning": "发烧",
+      "pos": "v.",
+      "start": 41.65,
+      "end": 42.72,
+      "forms": 1,
+      "wylie": "tsha ba rgyas",
+      "note": ""
+    },
+    {
+      "tibetan": "ཚ་བ་འཇགས།",
+      "meaning": "退烧",
+      "pos": "v.",
+      "start": 45.49,
+      "end": 46.62,
+      "forms": 1,
+      "wylie": "tsha ba 'jags",
+      "note": ""
+    },
+    {
+      "tibetan": "ཕན་ཐོགས།",
+      "meaning": "起效",
+      "pos": "v.",
+      "start": 49.36,
+      "end": 50.28,
+      "forms": 1,
+      "wylie": "phan thogs",
+      "note": ""
+    },
+    {
+      "tibetan": "ལྕིད་པོ།",
+      "meaning": "重的",
+      "pos": "",
+      "start": 53.08,
+      "end": 53.93,
+      "forms": 1,
+      "wylie": "lcid po",
+      "note": ""
+    },
+    {
+      "tibetan": "ཤེལ་དམ།",
+      "meaning": "玻璃瓶",
+      "pos": "",
+      "start": 56.9,
+      "end": 57.95,
+      "forms": 1,
+      "wylie": "shel dam",
+      "note": ""
+    },
+    {
+      "tibetan": "ལན་རྒྱག",
+      "meaning": "回复",
+      "pos": "v.",
+      "start": 60.62,
+      "end": 61.57,
+      "forms": 1,
+      "wylie": "lan rgyag",
+      "note": ""
+    },
+    {
+      "tibetan": "འཚོལ། བཙལ། བཙལ། ཚོལ།",
+      "meaning": "寻找",
+      "pos": "v.",
+      "start": 64.79,
+      "end": 69.27,
+      "forms": 4,
+      "wylie": "'tshol, btsal, btsal, tshol",
+      "note": "核对藏文与发音"
+    },
+    {
+      "tibetan": "འཕྲོད།",
+      "meaning": "（药物）适应",
+      "pos": "v.",
+      "start": 70.5,
+      "end": 71.21,
+      "forms": 1,
+      "wylie": "'phrod",
+      "note": ""
+    },
+    {
+      "tibetan": "ཉམས་གསོ་བྱེད།",
+      "meaning": "维修，修缮",
+      "pos": "v.",
+      "start": 74.28,
+      "end": 75.54,
+      "forms": 1,
+      "wylie": "nyams gso byed",
+      "note": ""
+    },
+    {
+      "tibetan": "གསར་བརྗེ་བྱེད།",
+      "meaning": "革命",
+      "pos": "v.",
+      "start": 79.7,
+      "end": 80.85,
+      "forms": 1,
+      "wylie": "gsar brje byed",
+      "note": ""
+    },
+    {
+      "tibetan": "རྗེ། བརྗེས། བརྗེ། རྗེས།",
+      "meaning": "换",
+      "pos": "v.",
+      "start": 83.58,
+      "end": 87.1,
+      "forms": 4,
+      "wylie": "rje, brjes, brje, rjes",
+      "note": "核对藏文与发音"
+    },
+    {
+      "tibetan": "རིལ་བུ།",
+      "meaning": "丸子",
+      "pos": "",
+      "start": 88.49,
+      "end": 89.35,
+      "forms": 1,
+      "wylie": "ril bu",
+      "note": ""
+    },
+    {
+      "tibetan": "ཞོན། ཞོན། བཞོན། ཞོན།",
+      "meaning": "骑",
+      "pos": "v.",
+      "start": 91.95,
+      "end": 95.71,
+      "forms": 4,
+      "wylie": "zhon, zhon, bzhon, zhon",
+      "note": "核对藏文与发音"
+    },
+    {
+      "tibetan": "ཀྲུང་དབྱང་།",
+      "meaning": "中央",
+      "pos": "",
+      "start": 97,
+      "end": 98.05,
+      "forms": 1,
+      "wylie": "krung dbyang",
+      "note": "核对藏文与发音"
+    },
+    {
+      "tibetan": "ཉེན་ཁ་ཆེ་པོ།",
+      "meaning": "危险的",
+      "pos": "",
+      "start": 100.92,
+      "end": 102.12,
+      "forms": 1,
+      "wylie": "nyen kha che po",
+      "note": ""
+    },
+    {
+      "tibetan": "བདེ་འཇགས་ཆེ་པོ།",
+      "meaning": "安全的",
+      "pos": "",
+      "start": 105.32,
+      "end": 106.53,
+      "forms": 1,
+      "wylie": "bde 'jags che po",
+      "note": ""
+    },
+    {
+      "tibetan": "འཛེག འཛེགས། འཛེག འཛེགས།",
+      "meaning": "攀登",
+      "pos": "v.",
+      "start": 110.22,
+      "end": 114.51,
+      "forms": 4,
+      "wylie": "'dzeg, 'dzegs, 'dzeg, 'dzegs",
+      "note": "核对藏文与发音"
+    },
+    {
+      "tibetan": "བརྗེ་པོ་རྒྱག",
+      "meaning": "交换",
+      "pos": "v.",
+      "start": 116.62,
+      "end": 117.56,
+      "forms": 1,
+      "wylie": "brje po rgyag",
+      "note": ""
+    }
+  ],
+  "name": "就医1",
+  "hash": "439f9361f597864107acbacc8057b3b443fb9e285623ac951f184223af8a1bb2"
+}

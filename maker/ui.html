@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>藏语制卡室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#213d38;font:15px/1.65 "Microsoft Yahei",sans-serif}main{max-width:1260px;margin:auto;padding:25px}h1,h2,p{margin:0}h1{font-size:26px;letter-spacing:2px}h2{font-size:17px;margin-bottom:12px}small,summary,p,label{color:#526963}summary{cursor:pointer}header,.line{display:flex;flex-wrap:wrap;align-items:center;gap:10px}header{justify-content:space-between;margin-bottom:20px}section{background:white;border:1px solid #dce3db;border-radius:15px;padding:20px;margin-bottom:16px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+button,input,textarea{font:inherit;border:1px solid #cfdad4;border-radius:7px;padding:7px 10px;max-width:100%;color:inherit;background:white}button{cursor:pointer;font-weight:600;white-space:nowrap;background:#edf4f0;border-color:transparent}button:hover{border-color:#438976}button.primary{background:#116854;color:white}button:disabled{opacity:.5}input[type=file],textarea,audio{width:100%}textarea{margin:10px 0;font-size:16px;resize:vertical}input[type=number]{width:88px}details{margin-top:12px}img{max-width:100%;display:block}#notice{padding:10px 14px;background:#e0eee6;border-radius:8px;margin-bottom:16px;white-space:pre-wrap}#notice.bad{background:#fee7d5;color:#913d14}.scroll{overflow:auto;max-height:65vh}table{width:100%;border-collapse:collapse;font-size:14px}th{position:sticky;top:0;background:#f1f4ef;padding:10px;text-align:left;z-index:1}td{border-bottom:1px solid #e8ece8;padding:7px 3px}td input{width:100%;min-width:58px;padding:5px}td input.bo{font:23px/1.8 'Microsoft Himalaya','Jomolhari',serif;min-width:165px}td input.zh{min-width:108px}td input.wy{min-width:115px}td input[type=number]{width:76px}td input.count{width:54px}td small{display:block;color:#ac5615;min-width:75px}td button{padding:5px 8px}tr.playing{background:#e1f4ed}#progress{margin-left:auto}#panel{position:sticky;top:0;z-index:2}#picture{max-height:42vh;overflow:auto}#picture img{width:100%;cursor:zoom-in}#picture img.big{width:160%;max-width:none;cursor:zoom-out}#endpoint{overflow-wrap:anywhere}#prompt{white-space:pre-wrap}input[type=checkbox]{width:18px;height:18px;vertical-align:middle;accent-color:#116854}@media(max-width:850px){.cols{display:block}main{padding:12px}section{padding:12px}}
+</style>
+<main><header><div><h1>藏语制卡室</h1><p>本地工具　/　词书与发音</p></div><div class="line"><button id="sample">载入《就医（1）》草稿</button><button id="restore">打开草稿</button><input hidden type=file id="draft" accept=".json"></div></header>
+<div class="cols"><section><h2>01　导入单词</h2>
+<input type=file id="image" accept=".jfif,.jpg,.jpeg,.png,.webp">
+<details><summary>图片识别设置与提示词</summary>
+<p>仅点击「发送图片识别」时，图片会发送到以下服务，可能产生费用。密钥仅供本次请求使用，也可以使用环境变量。</p><small id="endpoint"></small>
+<div class="line"><input id="model" value="gpt-4o-mini" aria-label="模型"><input id="key" type=password placeholder="API 密钥" autocomplete=off><button id="ocr">发送图片识别</button></div>
+<p>也可复制以下提示词给 AI，再粘贴结果。</p><small id="prompt"></small></details>
+<textarea id="words" rows=4 placeholder="粘贴 AI 返回的 JSON，或从表格复制藏文、中文、词性、词形数（后两列可省略，用制表符分隔）。"></textarea>
+<button id="parse">生成词条</button> <small>按录音顺序排列，每行一词</small></section>
+<section><h2>02　匹配录音</h2>
+<div class="line"><label>课名 <input id="name" placeholder="例如 就医1"></label><small>同时作为文件名前缀</small></div>
+<p style="margin:12px 0 4px">选择整课录音 · M4A / MP3 / WAV</p>
+<input type=file id="audio" accept="audio/*,.m4a"><audio id="player" controls></audio>
+<div class="line"><label>静音间隔 <input type=number id="gap" value=300 min=100 max=1500> ms</label><label>相对门限 <input type=number id="db" value="-16" min="-55" max="0"> dB</label></div>
+<div class="line" style="margin-top:14px"><button class="primary" id="align">自动匹配发音</button><small>会重算全部时间</small></div></section></div>
+<div id="notice" role=status>首次使用可载入示例草稿，再选择原始 M4A。新课请先生成词条。</div>
+<section><div class="line"><h2>03　逐条校对</h2><b id="progress"></b><button id="stop">停止试听</button><button id="save">保存草稿</button><button id="export" class="primary">导出更新包 ↓</button></div>
+<details id="compare" hidden><summary>对照原图 · 点击图片放大</summary><div id="picture"><img id="img"></div></details>
+<p style="margin:10px 0">▶ 试听导出范围　原声含重复与中文　起止时间单位为秒，可用方向键微调。修改藏文会重新转写。</p>
+<div class="scroll"><table><thead><tr><th>#</th><th>藏文</th><th>中文</th><th>词性</th><th>威利转写</th><th>词形数</th><th>开始</th><th>结束</th><th>试听</th><th>已核对</th><th>编辑</th></tr></thead><tbody id="body"></tbody></table></div>
+<button id="add">＋ 添加词条</button> <small>导出包含合并后的 words.json 和本课 clips，原文件保持不变。</small></section>
+</main>
+<script>
+const $=id=>document.getElementById(id), player=$('player')
+let config,rows=[],hash='',expected='',duration=0,source,ctx,buffer,serial=0,dirty=false
+function msg(s,bad=false){$('notice').textContent=s;$('notice').className=bad?'bad':''}
+async function api(path,data={}){
+ const r=await fetch('/'+path,{method:'POST',headers:{'X-Token':'__TOKEN__'},body:data instanceof File?data:JSON.stringify(data)})
+ if(!r.ok)throw Error((await r.json()).error)
+ return ['export','sample-audio'].includes(path)?r.blob():r.json()
+}
+function bind(id,fn,event='onclick'){
+ $(id)[event]=async()=>{try{$(id).disabled=true;await fn()}catch(e){msg(e.message,true)}finally{$(id).disabled=false}}
+}
+function save(blob,file){
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=file;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+}
+function stop(){serial++;player.pause();if(source){source.onended=null;source.stop();source=null}document.querySelector('.playing')?.classList.remove('playing')}
+function ready(){if(!hash||expected&&hash!==expected)throw Error('请选择与草稿一致的录音，或重新自动匹配')}
+async function listen(i,full){
+ stop();ready();let n=serial
+ const a=Number(rows[i].start),b=Number(full?(rows[i+1]?.start||duration):rows[i].end)
+ if(!(a>=0&&a<b&&b<=duration+.001))throw Error('请检查起止时间')
+ ctx??=new AudioContext();await ctx.resume()
+ buffer??=$('audio').files[0].arrayBuffer().then(x=>ctx.decodeAudioData(x))
+ const data=await buffer;if(n!==serial)return
+ source=ctx.createBufferSource();source.buffer=data;source.connect(ctx.destination)
+ source.onended=()=>{if(n===serial)stop()};source.start(0,a,b-a)
+ $('body').children[i].classList.add('playing')
+}
+function progress(){$('progress').textContent=rows.filter(r=>r.checked).length+' / '+rows.length+' 已核对'}
+const pending=new Set()
+function render(){
+ stop();$('body').replaceChildren();progress()
+ rows.forEach((r,i)=>{
+ const tr=$('body').insertRow();tr.insertCell().textContent=i+1
+ const check=document.createElement('input');check.type='checkbox';check.checked=!!r.checked
+ check.onchange=()=>{dirty=true;r.checked=check.checked;progress()}
+ for(const [key,cls] of Object.entries({tibetan:'bo',meaning:'zh',pos:'',wylie:'wy',forms:'count',start:'',end:''})){
+ let el=document.createElement('input');el.className=cls;el.value=r[key]??'';el.title=el.value
+ if(['start','end','forms'].includes(key)){el.type='number';el.step=key==='forms'?1:.01;el.min=key==='forms'?1:0}
+ el.oninput=()=>{
+ dirty=true;r[key]=el.value;el.title=el.value;r.checked=check.checked=false;progress()
+ if(key==='tibetan'){
+ const text=el.value;r.wylie='';tr.querySelector('.wy').value=''
+ const task=api('wylie',{text}).then(v=>{if(r.tibetan===text&&!r.wylie){r.wylie=v;tr.querySelector('.wy').value=v}}).catch(e=>msg(e.message,true)).finally(()=>pending.delete(task));pending.add(task)
+ }}
+ tr.insertCell().append(el)
+ }
+ function action(td,label,fn){let btn=document.createElement('button');btn.textContent=label;btn.onclick=()=>Promise.resolve().then(fn).catch(e=>msg(e.message,true));td.append(btn)}
+ const play=tr.insertCell();play.style.whiteSpace='nowrap';action(play,'▶',()=>listen(i,false));action(play,'原声',()=>listen(i,true))
+ let td=tr.insertCell();td.append(check);let note=document.createElement('small');note.textContent=r.note||'';td.append(note)
+ td=tr.insertCell();td.style.whiteSpace='nowrap';action(td,'＋',()=>add(i+1));action(td,'删',()=>{if(confirm('删除这条词？')){rows.splice(i,1);dirty=true;render()}})
+ })
+}
+function add(i){rows.splice(i,0,{forms:1});dirty=true;render()}
+bind('add',()=>add(rows.length));bind('stop',stop)
+function replaceOK(){return !rows.length||confirm('替换当前词条和时间？如需保留，请先保存草稿。')}
+async function load(list){
+ if(!Array.isArray(list)||!list.length||list.length>500||list.some(r=>!r.tibetan||!r.meaning))throw Error('请检查藏文、中文和词条数量')
+ if(!replaceOK())return
+ const next=[]
+ for(const r of list)next.push({...r,forms:r.forms||r.tibetan.match(/།/g)?.length||1,wylie:r.wylie||await api('wylie',{text:r.tibetan})})
+ rows=next;expected='';dirty=true;render();msg('已生成 '+rows.length+' 条，请检查顺序和词形数，再匹配录音。')
+}
+bind('parse',async()=>{
+ let s=$('words').value.trim().replace(/^```(json)?|```$/g,'').trim()
+ if(/^[\[{]/.test(s)){let obj=JSON.parse(s);await load(obj.cards||obj)}
+ else await load(s.split(/\r?\n/).filter(Boolean).map(l=>{let [tibetan,meaning,pos,forms]=l.split('\t');return {tibetan,meaning,pos,forms}}))
+})
+bind('image',()=>{const file=$('image').files[0];if(file){$('img').src=URL.createObjectURL(file);$('compare').hidden=false;$('compare').open=true}},'onchange')
+$('img').onclick=()=>$('img').classList.toggle('big')
+bind('ocr',async()=>{
+ const file=$('image').files[0];if(!file)throw Error('请先选择图片')
+ const image=await new Promise((ok,fail)=>{const reader=new FileReader();reader.onload=()=>ok(reader.result);reader.onerror=fail;reader.readAsDataURL(file)})
+ msg('正在识别图片…')
+ const key=$('key').value;$('key').value=''
+ const list=await api('ocr',{image,key,model:$('model').value})
+ $('words').value=JSON.stringify(list,null,2);await load(list)
+})
+function restore(d){
+ if(!Array.isArray(d.rows)||!d.rows.length||d.rows.length>500)throw Error('草稿格式错误')
+ if(!replaceOK())return
+ rows=structuredClone(d.rows);expected=d.hash;$('name').value=d.name;render();dirty=false
+ msg(expected&&expected!==hash?'已载入草稿，请选择对应的原录音。':'已载入，可直接校对。')
+ return true
+}
+bind('sample',async()=>{
+ if(!restore(config.sample)||hash===expected)return
+ const transfer=new DataTransfer()
+ transfer.items.add(new File([await api('sample-audio')],'就医（1）单词.m4a',{type:'audio/mp4'}))
+ $('audio').files=transfer.files
+ await $('audio').onchange()
+})
+bind('restore',()=>$('draft').click())
+bind('draft',async()=>{const file=$('draft').files[0];$('draft').value='';if(file)restore(JSON.parse(await file.text()))},'onchange')
+bind('audio',async()=>{
+ stop();hash='';buffer=null;const file=$('audio').files[0];if(!file)return
+ player.src=URL.createObjectURL(file);msg('正在分析录音…')
+ const res=await api('audio',file);hash=res.hash;duration=res.duration
+ msg('录音 '+duration.toFixed(2)+' 秒。'+(expected&&hash!==expected?'与草稿不一致，请更换或重新匹配。':expected?'已匹配草稿，可试听。':'可进行自动匹配。'),!!expected&&hash!==expected)
+},'onchange')
+bind('align',async()=>{
+ if(!hash||!rows.length)throw Error('请先导入词条和录音')
+ if(rows.some(r=>r.end)&&!confirm('将替换当前所有起止时间和核对状态，继续吗？'))return
+ await Promise.all([...pending])
+ const data=await api('align',{hash,rows,gap:$('gap').value,db:$('db').value})
+ rows=data.rows.map(r=>({...r,checked:false}));expected=hash;dirty=true;render()
+ msg('检测到 '+data.count+' 个语音片段，已按顺序匹配 '+rows.length+' 条。请试听，重点检查标记项。')
+})
+bind('save',async()=>{await Promise.all([...pending]);save(new Blob([JSON.stringify({rows,name:$('name').value,hash:expected||hash},null,2)]),'制卡草稿.json');dirty=false})
+bind('export',async()=>{
+ ready();if(!rows.length||rows.some(r=>r.start==null||r.start===''||!r.end))throw Error('请先匹配录音并补全时间')
+ if(rows.some(r=>!r.checked)&&!confirm('仍有未核对的词条，确认导出供检查？'))return
+ await Promise.all([...pending]);const name=$('name').value.trim();msg('正在合并词书、编码 MP3…')
+ const blob=await api('export',{name,hash,rows});save(blob,name+'-更新包.zip');msg('更新包已生成，请先备份原词书，再将压缩包内容合并到项目根目录。')
+})
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
+api('config').then(c=>{config=c;$('endpoint').textContent=c.url;$('prompt').textContent=c.prompt}).catch(e=>msg(e.message,true))
+</script></html>
